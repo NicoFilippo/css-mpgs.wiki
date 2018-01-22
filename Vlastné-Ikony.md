@@ -15,3 +15,5 @@
 
 Podľa tejto nápovedy si môžete urobiť ikonu. Pro různé příklady podívejte na databázi ikon na plug.dj: https://rcs.radiant.dj/badges . Když je hotová, ikonu pošlete na tvůrci kódu NicoFilippo.
 (Discord: *NicoFilippo#2919* // Skype: *nicofilippo*)
+
+* Majitel kódu (NicoFilippo) nebo komunity (MrFilip_CZE) si plně vyhrazuje právo odmítnout nebo odstranit ikonu s pádným důvodem.
